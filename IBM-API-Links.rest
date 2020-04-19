@@ -2,3 +2,4 @@
 http://heidloff.net/article/how-to-use-api-connect-loopback-bluemix
 https://ibm-apiconnect.github.io/pot/lab2_overview.html
 https://medium.com/@VidyasagarMSC/openapi-specification-yaml-with-api-connect-fccf4386882c
+https://nordicapis.com/blog/page/4/
