@@ -1,0 +1,4 @@
+# ## https://iteritory.com/ibm-api-connect-tutorial-how-to-develop-apis-in-ibm-api-connect/
+http://heidloff.net/article/how-to-use-api-connect-loopback-bluemix
+https://ibm-apiconnect.github.io/pot/lab2_overview.html
+https://medium.com/@VidyasagarMSC/openapi-specification-yaml-with-api-connect-fccf4386882c
